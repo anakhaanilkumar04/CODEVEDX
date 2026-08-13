@@ -1,0 +1,21 @@
+$ john --wordlist=/usr/share/wordlists/rockyou.txt file2.txt
+Warning: detected hash type "md5crypt", but the string is also recognized as "md5crypt-long"
+Use the "--format=md5crypt-long" option to force loading these as that type instead
+Using default input encoding: UTF-8
+Loaded 6 password hashes with 6 different salts (md5crypt, crypt(3) $1$ (and variants) [MD5 256/256 AVX2 8x3])
+Will run 2 OpenMP threads
+Press 'q' or Ctrl-C to abort, almost any other key for status
+babygirl         (?)
+monkey           (?)
+daniel           (?)
+                 (?)          <- empty-string password (blank line in wordlist)
+admin            (?)
+admin123         (?)
+6g 0:00:00:00 DONE (2026-07-26 03:11) 7.142g/s 107200p/s 137371c/s 137371C/s anthony..MILLONARIOS
+Use the "--show" option to display all of the cracked passwords reliably
+Session completed.
+
+RESULT: 6 out of 6 hashes (100%) cracked in under 1 second using the rockyou.txt
+dictionary. Every candidate password existed verbatim in the rockyou.txt breach
+corpus, and the MD5-crypt hashing scheme offered no meaningful resistance at this
+guess rate (~137,000 hash comparisons/second on this hardware).
